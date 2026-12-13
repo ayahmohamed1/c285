@@ -30,7 +30,7 @@ const ahmedGift: GiftData = {
 الحمدلله عليك مليون مره 🤍`,
   musicCoverImage: "/images/song-cover.jpg",
   musicUrl: "/music/our-song.mp3",
-  songTitle: "Our Special Track",
+  songTitle: "",
 };
 
 const giftData: Record<string, GiftData> = {

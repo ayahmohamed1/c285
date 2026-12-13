@@ -308,7 +308,7 @@ export default function GiftClient({ data }: Props) {
         <div className="screen-scroll-container">
           <div className="stationery-card music-player-card">
             <div className="navy-badge-tag">Now Playing</div>
-            <h2 className="handwritten music-header-title">Our Special Track</h2>
+            <h2 className="handwritten music-header-title"></h2>
 
             <div className="album-art">
               <Image
